@@ -1,0 +1,1237 @@
+:root {
+  --burgundy: #641c35;
+  --saffron: #d4a64a;
+  --navy: #172e55;
+  --cream: #f8f1e7;
+  --white: #ffffff;
+  --text-dark: #1f1b1d;
+  --border-soft: #dfd2be;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Tahoma", "Segoe UI", Arial, sans-serif;
+  background-color: var(--cream);
+  color: var(--text-dark);
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 90%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* الشريط العلوي */
+.site-header {
+  background-color: var(--navy);
+  color: var(--white);
+  border-bottom: 3px solid var(--saffron);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 14px 0;
+}
+
+.brand-title {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--saffron);
+}
+
+.brand-idea {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--cream);
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.main-nav a {
+  color: var(--cream);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active-link {
+  color: var(--saffron);
+}
+
+.main-nav .nav-cta {
+  background-color: var(--burgundy);
+  color: var(--cream);
+  padding: 7px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--saffron);
+}
+
+/* الواجهة الرئيسية */
+.hero-section {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--burgundy) 100%);
+  color: var(--cream);
+  padding: 64px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.eyebrow {
+  color: var(--saffron);
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.hero-text h1 {
+  font-size: 2.2rem;
+  line-height: 1.35;
+  margin-bottom: 16px;
+  color: var(--white);
+}
+
+.hero-desc {
+  font-size: 1.05rem;
+  color: var(--cream);
+  margin-bottom: 24px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.hero-image-box {
+  background-color: var(--cream);
+  color: var(--navy);
+  padding: 12px;
+  border-radius: 12px;
+  border: 3px solid var(--saffron);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+.hero-image-box img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.img-caption {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-align: center;
+  color: var(--burgundy);
+}
+
+/* الأقسام والأزرار */
+.section {
+  padding: 64px 0;
+}
+
+.section-cream {
+  background-color: var(--cream);
+}
+
+.section-navy {
+  background-color: var(--navy);
+  color: var(--cream);
+}
+
+.section-head {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 40px;
+}
+
+.section-head h2 {
+  font-size: 1.85rem;
+  color: var(--burgundy);
+  margin-bottom: 8px;
+}
+
+.light-head h2 {
+  color: var(--saffron);
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-gold {
+  background-color: var(--saffron);
+  color: var(--navy);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--cream);
+  border-color: var(--saffron);
+}
+
+.btn-burgundy {
+  background-color: var(--burgundy);
+  color: var(--cream);
+}
+
+.btn-outline-dark {
+  background-color: var(--white);
+  color: var(--navy);
+  border-color: var(--navy);
+}
+
+/* بطاقات أبواب الأرشيف */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.room-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-soft);
+  border-top: 4px solid var(--burgundy);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(23, 46, 85, 0.08);
+}
+
+.room-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 18px;
+}
+
+.card-tag {
+  display: inline-block;
+  background-color: var(--cream);
+  color: var(--burgundy);
+  border: 1px solid var(--saffron);
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 2px 10px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+.card-body h3 {
+  color: var(--navy);
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  font-size: 0.94rem;
+  color: var(--text-dark);
+}
+
+/* مكتبة أعماله */
+.library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.book-card {
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(212, 166, 74, 0.45);
+  border-right: 5px solid var(--saffron);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.book-type {
+  display: inline-block;
+  color: var(--saffron);
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.book-card h3 {
+  color: var(--white);
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.book-card p {
+  color: var(--cream);
+  font-size: 0.94rem;
+}
+
+/* الاختبار التفاعلي */
+.quiz-box {
+  background-color: var(--white);
+  border: 2px solid var(--saffron);
+  border-radius: 12px;
+  padding: 28px;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.quiz-question {
+  margin-bottom: 22px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.q-title {
+  font-weight: bold;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.quiz-question label {
+  display: block;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.quiz-question input[type="radio"] {
+  margin-left: 8px;
+  accent-color: var(--burgundy);
+}
+
+.quiz-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.quiz-result {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  display: none;
+}
+
+.quiz-result.show {
+  display: block;
+  background-color: var(--cream);
+  border: 1px solid var(--burgundy);
+  color: var(--burgundy);
+}
+
+/* صفحة التواصل */
+.contact-page {
+  min-height: 70vh;
+}
+
+.contact-box {
+  background-color: var(--white);
+  border: 2px solid var(--burgundy);
+  border-radius: 12px;
+  padding: 28px;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #c9b9a3;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  background-color: var(--cream);
+  color: var(--text-dark);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--burgundy);
+  background-color: var(--white);
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.contact-feedback {
+  margin-top: 18px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  display: none;
+}
+
+.contact-feedback.success {
+  display: block;
+  background-color: #eef7f0;
+  border: 1px solid #2e7d32;
+  color: #1b5e20;
+}
+
+.contact-feedback.error {
+  display: block;
+  background-color: #fdf0f3;
+  border: 1px solid var(--burgundy);
+  color: var(--burgundy);
+}
+
+/* التذييل */
+.site-footer {
+  background-color: var(--burgundy);
+  color: var(--cream);
+  padding: 18px 0;
+  border-top: 3px solid var(--saffron);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.9rem;
+}
+
+.site-footer a {
+  color: var(--saffron);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+@media (max-width: 820px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-text h1 {
+    font-size: 1.75rem;
+  }
+}/* روابط بطاقات الغرف في الصفحة الرئيسية */
+.room-card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  height: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-card-link:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(23, 46, 85, 0.16);
+}
+
+.room-card-link .room-card {
+  height: 100%;
+}
+
+.card-enter-hint {
+  display: inline-block;
+  margin-top: 12px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  color: var(--burgundy);
+}
+
+/* تخطيط صفحة الغرفة المستقلة */
+.room-top-bar {
+  margin-bottom: 24px;
+}
+
+.room-hero {
+  display: grid;
+  grid-template-columns: 1.2fr 0.85fr;
+  gap: 32px;
+  align-items: center;
+  background-color: var(--white);
+  border: 1px solid var(--border-soft);
+  border-top: 4px solid var(--burgundy);
+  border-radius: 12px;
+  padding: 28px;
+  margin-bottom: 32px;
+  box-shadow: 0 6px 18px rgba(23, 46, 85, 0.08);
+}
+
+.room-hero-text h1 {
+  font-size: 2rem;
+  color: var(--navy);
+  margin: 10px 0 12px;
+}
+
+.room-hero-text p {
+  font-size: 1rem;
+  color: var(--text-dark);
+}
+
+.room-photo-card {
+  background-color: var(--cream);
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid var(--saffron);
+}
+
+.room-photo-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* اللوحة التفاعلية والأزرار داخل كل غرفة */
+.interactive-panel {
+  background-color: var(--white);
+  border: 2px solid var(--saffron);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 6px 18px rgba(23, 46, 85, 0.08);
+}
+
+.interactive-panel h2 {
+  font-size: 1.55rem;
+  color: var(--burgundy);
+  margin-bottom: 6px;
+}
+
+.panel-subtitle {
+  color: var(--navy);
+  margin-bottom: 18px;
+  font-size: 0.95rem;
+}
+
+.room-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.room-tab-btn {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 2px solid var(--navy);
+  background-color: var(--cream);
+  color: var(--navy);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.room-tab-btn:hover {
+  border-color: var(--burgundy);
+  color: var(--burgundy);
+}
+
+.room-tab-btn.active {
+  background-color: var(--burgundy);
+  border-color: var(--burgundy);
+  color: var(--cream);
+}
+
+.room-tab-panel {
+  display: none;
+  background-color: var(--cream);
+  border-right: 4px solid var(--saffron);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.room-tab-panel.active {
+  display: block;
+}
+
+.room-tab-panel h3 {
+  color: var(--navy);
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.room-tab-panel p {
+  color: var(--text-dark);
+  font-size: 0.96rem;
+}
+
+@media (max-width: 820px) {
+  .room-hero {
+    grid-template-columns: 1fr;
+  }
+}
+.mirrors-section {
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 1.5rem;
+}
+
+.mirrors-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.mirrors-counter {
+  font-weight: 600;
+}
+
+.mirrors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem;
+}
+
+.mirror-card {
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  border-radius: 12px;
+  padding: 1.25rem;
+  background: #ffffff;
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.mirror-card.is-fading {
+  opacity: 0;
+  transform: translateY(-6px);
+  pointer-events: none;
+}
+
+.mirror-role {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.mirror-question {
+  margin: 0 0 1rem;
+  line-height: 1.7;
+}
+
+.mirror-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.mirror-option-btn {
+  text-align: right;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.mirror-option-btn:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.mirrors-finale {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  text-align: center;
+}
+
+.mirrors-reset-btn {
+  margin-top: 0.75rem;
+  padding: 0.65rem 1.25rem;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+/* تنسيق ألوان مرايا القصيبي (كحلي + ذهبي + كريمي) */
+.mirrors-section {
+  background: linear-gradient(160deg, #0d1b2a 0%, #162a42 100%);
+  color: #f6f1e7;
+  border: 1px solid rgba(201, 162, 77, 0.35);
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(8, 15, 26, 0.28);
+}
+
+.mirrors-header {
+  border-bottom: 1px solid rgba(201, 162, 77, 0.28);
+  padding-bottom: 1rem;
+}
+
+.mirrors-header h2 {
+  color: #e3c276;
+  margin: 0;
+}
+
+.mirrors-counter {
+  color: #f6f1e7;
+  background: rgba(201, 162, 77, 0.14);
+  border: 1px solid rgba(201, 162, 77, 0.45);
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+}
+
+.mirrors-counter span {
+  color: #e8cb86;
+  font-weight: 700;
+}
+
+.mirror-card {
+  background: #fbf8f2;
+  color: #132235;
+  border: 1px solid rgba(201, 162, 77, 0.45);
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(5, 12, 22, 0.22);
+}
+
+.mirror-role {
+  color: #9a7424;
+  background: rgba(201, 162, 77, 0.16);
+  border: 1px solid rgba(201, 162, 77, 0.35);
+  border-radius: 999px;
+  padding: 0.2rem 0.7rem;
+}
+
+.mirror-question {
+  color: #0f1c2e;
+}
+
+.mirror-option-btn {
+  color: #0f1c2e;
+  background: #f6f1e7;
+  border: 1px solid rgba(15, 28, 46, 0.2);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.mirror-option-btn:hover {
+  background: #13263d;
+  color: #f6f1e7;
+  border-color: #c9a24d;
+}
+
+.mirrors-finale {
+  background: rgba(251, 248, 242, 0.08);
+  border: 1px solid rgba(201, 162, 77, 0.55);
+  border-radius: 14px;
+  color: #f6f1e7;
+}
+
+.mirrors-finale h3 {
+  color: #e3c276;
+  margin-top: 0;
+}
+
+.mirrors-reset-btn {
+  background: linear-gradient(135deg, #c9a24d 0%, #dfc075 100%);
+  color: #0d1b2a;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.mirrors-reset-btn:hover {
+  filter: brightness(1.06);
+}
+/* تنسيق ميزة حوار مع العبرة (كحلي + ذهبي + كريمي) */
+.lesson-section {
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 1.75rem;
+  background: linear-gradient(160deg, #0d1b2a 0%, #162a42 100%);
+  color: #f6f1e7;
+  border: 1px solid rgba(201, 162, 77, 0.35);
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(8, 15, 26, 0.28);
+}
+
+.lesson-header {
+  border-bottom: 1px solid rgba(201, 162, 77, 0.28);
+  padding-bottom: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.lesson-header h2 {
+  margin: 0 0 0.35rem;
+  color: #e3c276;
+}
+
+.lesson-subtitle {
+  margin: 0;
+  color: #e9e2d4;
+  line-height: 1.6;
+}
+
+.lesson-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+}
+
+.lesson-btn {
+  padding: 0.65rem 1.05rem;
+  border-radius: 999px;
+  border: 1px solid rgba(201, 162, 77, 0.45);
+  background: rgba(251, 248, 242, 0.08);
+  color: #f6f1e7;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.lesson-btn:hover {
+  background: rgba(201, 162, 77, 0.2);
+  border-color: #e3c276;
+}
+
+.lesson-btn.is-active {
+  background: linear-gradient(135deg, #c9a24d 0%, #dfc075 100%);
+  color: #0d1b2a;
+  border-color: #e8cb86;
+}
+
+.lesson-panel {
+  background: #fbf8f2;
+  color: #132235;
+  border: 1px solid rgba(201, 162, 77, 0.5);
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 24px rgba(5, 12, 22, 0.22);
+}
+
+.lesson-badge {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #9a7424;
+  background: rgba(201, 162, 77, 0.16);
+  border: 1px solid rgba(201, 162, 77, 0.35);
+  border-radius: 999px;
+  padding: 0.2rem 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.lesson-panel h3 {
+  margin: 0 0 0.85rem;
+  color: #0d1b2a;
+  font-size: 1.3rem;
+}
+
+.lesson-quote {
+  margin: 0 0 1.15rem;
+  padding: 0.9rem 1.1rem;
+  border-right: 4px solid #c9a24d;
+  background: #f6f1e7;
+  color: #162a42;
+  border-radius: 8px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+
+.lesson-takeaway {
+  color: #1f334a;
+  line-height: 1.75;
+}
+
+.lesson-takeaway strong {
+  color: #9a7424;
+}
+
+.lesson-takeaway p {
+  margin: 0.35rem 0 0;
+}
+/* تنسيق ميزة شعر يلامس شخصيتك (عنابي غني + تباين واضح) */
+.poetry-match-section {
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 1.85rem;
+  background: linear-gradient(155deg, #4a0e1d 0%, #6f152c 55%, #3a0915 100%);
+  color: #fff9f5;
+  border: 1px solid #d4a853;
+  border-radius: 18px;
+  box-shadow: 0 18px 38px rgba(45, 7, 17, 0.35);
+}
+
+.poetry-match-header {
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid rgba(255, 249, 245, 0.24);
+  padding-bottom: 1rem;
+}
+
+.poetry-match-header h2 {
+  margin: 0 0 0.4rem;
+  color: #ffd98e;
+  font-size: 1.65rem;
+}
+
+.poetry-match-subtitle {
+  margin: 0;
+  color: #fff5ee;
+  line-height: 1.7;
+}
+
+.poetry-match-form {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.poetry-match-input {
+  flex: 1;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  border: 2px solid #e2b866;
+  background: #fffdfb;
+  color: #2b0710;
+  font-size: 1rem;
+  outline: none;
+}
+
+.poetry-match-input::placeholder {
+  color: #7c4d58;
+}
+
+.poetry-match-input:focus {
+  border-color: #ffe2a3;
+  box-shadow: 0 0 0 3px rgba(255, 217, 142, 0.35);
+}
+
+.poetry-match-btn {
+  padding: 0.85rem 1.75rem;
+  border-radius: 10px;
+  border: 2px solid #ffe2a3;
+  background: #9e1b3b;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.poetry-match-btn:hover {
+  background: #bd2248;
+  transform: translateY(-1px);
+}
+
+.poetry-match-card {
+  background: #fffaf6;
+  color: #2b0710;
+  border: 2px solid #8d1936;
+  border-right: 6px solid #6f152c;
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 24px rgba(32, 4, 11, 0.25);
+}
+
+.poetry-match-tag {
+  display: inline-block;
+  background: #6f152c;
+  color: #fff6ed;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.poetry-match-card h3 {
+  margin: 0 0 0.85rem;
+  color: #540d1f;
+  font-size: 1.35rem;
+}
+
+.poetry-match-verses {
+  margin: 0 0 1rem;
+  padding: 1rem 1.2rem;
+  background: #f9ecee;
+  border-right: 4px solid #8d1936;
+  border-radius: 8px;
+  color: #26050d;
+  font-size: 1.08rem;
+  line-height: 2;
+  font-weight: 600;
+  white-space: pre-line;
+}
+
+.poetry-match-note {
+  margin: 0;
+  color: #5a1b2b;
+  line-height: 1.7;
+  font-weight: 600;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .poetry-match-form {
+    flex-direction: column;
+  }
+
+  .poetry-match-btn {
+    width: 100%;
+  }
+}
+/* تنسيق قسم أثر الكلمة... لك أنت (عنابي واضح + تباين عالٍ) */
+.word-impact-section {
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 1.85rem;
+  background: linear-gradient(155deg, #561020 0%, #6e172a 55%, #871e35 100%);
+  color: #fff9f6;
+  border: 2px solid #e6be73;
+  border-radius: 18px;
+  box-shadow: 0 18px 36px rgba(86, 16, 32, 0.32);
+}
+
+.word-impact-header {
+  text-align: center;
+}
+
+.word-impact-header h2 {
+  margin: 0 0 0.5rem;
+  color: #ffe2a8;
+  font-size: 1.7rem;
+}
+
+.word-impact-subtitle {
+  margin: 0 auto 1.35rem;
+  max-width: 680px;
+  color: #fff5ef;
+  line-height: 1.75;
+}
+
+.word-impact-launch-btn {
+  padding: 0.85rem 1.85rem;
+  border-radius: 999px;
+  border: 2px solid #ffe2a8;
+  background: #fff8f2;
+  color: #561020;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.word-impact-launch-btn:hover {
+  background: #871e35;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.word-impact-workspace {
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 248, 242, 0.28);
+}
+
+.word-impact-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-bottom: 1.25rem;
+}
+
+.word-impact-tab {
+  padding: 0.7rem 1.2rem;
+  border-radius: 10px;
+  border: 2px solid #e6be73;
+  background: #561020;
+  color: #fff9f6;
+  font-size: 0.96rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.word-impact-tab:hover {
+  background: #871e35;
+}
+
+.word-impact-tab.is-active {
+  background: #fff8f2;
+  color: #561020;
+  border-color: #ffe2a8;
+}
+
+.word-impact-panel {
+  background: #fff9f5;
+  color: #3d0a16;
+  border: 2px solid #6e172a;
+  border-right: 6px solid #871e35;
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 24px rgba(56, 9, 20, 0.22);
+}
+
+.word-impact-badge {
+  display: inline-block;
+  background: #6e172a;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.word-impact-panel h3 {
+  margin: 0 0 0.75rem;
+  color: #561020;
+  font-size: 1.35rem;
+}
+
+.word-impact-body {
+  margin: 0 0 1rem;
+  color: #4a0e1d;
+  line-height: 1.85;
+  font-weight: 600;
+}
+
+.word-impact-points {
+  margin: 0;
+  padding-right: 1.3rem;
+  color: #561020;
+  line-height: 1.9;
+}
+
+.word-impact-points li + li {
+  margin-top: 0.35rem;
+}
+/* تنسيق زر الانتقال إلى صفحة أثر الكلمة وواجهة الصفحة المستقلة */
+.impact-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.5rem;
+  border-radius: 999px;
+  border: 2px solid #ffe2a8;
+  background: linear-gradient(135deg, #561020 0%, #6e172a 55%, #871e35 100%);
+  color: #fff9f6;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(86, 16, 32, 0.28);
+  transition: transform 0.15s ease, filter 0.2s ease;
+}
+
+.impact-nav-btn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+
+.impact-page-body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fff6f3 0%, #f8e9e6 100%);
+}
+
+.impact-page-wrapper {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.impact-page-topbar {
+  margin-bottom: 1rem;
+}
+
+.impact-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.65rem 1.2rem;
+  border-radius: 999px;
+  border: 2px solid #6e172a;
+  background: #fff9f6;
+  color: #561020;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.impact-back-btn:hover {
+  background: #6e172a;
+  color: #ffffff;
+}
+.ghazi-link {
+  display: inline-block;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 2px solid rgba(212, 175, 55, 0.55);
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.ghazi-link:hover,
+.ghazi-link:focus-visible {
+  transform: translateY(-4px) scale(1.015);
+  border-color: #d4af37;
+  box-shadow: 0 14px 32px rgba(15, 35, 66, 0.35);
+}
+
+.ghazi-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: pointer;
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أثر الكلمة... لك أنت</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="impact-page-body">
+  <main class="impact-page-wrapper">
+    <div class="impact-page-topbar">
+      <a href="index.html" class="impact-back-btn">→ العودة إلى الرئيسية</a>
+    </div>
+
+    <section id="word-impact" class="word-impact-section" dir="rtl" aria-label="أثر الكلمة لك أنت">
+      <div class="word-impact-header">
+        <h2>أثر الكلمة... لك أنت</h2>
+        <p class="word-impact-subtitle">
+          افتح المساحة التفاعلية لتنتقل بين ثلاثة فروع تمنحك رسالة، ومنهج قراءة، وخطوة عملية ليومك.
+        </p>
+        <button
+          type="button"
+          id="word-impact-launch"
+          class="word-impact-launch-btn"
+          aria-expanded="false"
+          aria-controls="word-impact-workspace"
+        >
+          انطلق إلى أثر الكلمة
+        </button>
+      </div>
+
+      <div id="word-impact-workspace" class="word-impact-workspace" hidden>
+        <div class="word-impact-tabs" role="tablist" aria-label="فروع أثر الكلمة">
+          <button
+            type="button"
+            class="word-impact-tab is-active"
+            role="tab"
+            id="tab-message"
+            aria-controls="word-impact-panel"
+            aria-selected="true"
+            data-target="message"
+          >
+            رسالة لك أنت
+          </button>
+          <button
+            type="button"
+            class="word-impact-tab"
+            role="tab"
+            id="tab-reading"
+            aria-controls="word-impact-panel"
+            aria-selected="false"
+            data-target="reading"
+          >
+            كيف تقرأ البيت الشعري؟
+          </button>
+          <button
+            type="button"
+            class="word-impact-tab"
+            role="tab"
+            id="tab-action"
+            aria-controls="word-impact-panel"
+            aria-selected="false"
+            data-target="action"
+          >
+            أثرك الصغير اليوم
+          </button>
+        </div>
+
+        <article
+          id="word-impact-panel"
+          class="word-impact-panel"
+          role="tabpanel"
+          aria-live="polite"
+        >
+          <span id="word-impact-badge" class="word-impact-badge"></span>
+          <h3 id="word-impact-title"></h3>
+          <p id="word-impact-body" class="word-impact-body"></p>
+          <ul id="word-impact-points" class="word-impact-points"></ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

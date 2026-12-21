@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>غرفة الكاتب - ما وراء الشخصية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-title">ما وراء الشخصية</span>
+        <span class="brand-idea">لم يكن شخصًا واحدًا</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="poet.html">غرفة الشاعر</a>
+        <a href="writer.html" class="active-link">غرفة الكاتب</a>
+        <a href="diplomat.html">غرفة الدبلوماسي</a>
+        <a href="minister.html">غرفة المسؤول</a>
+        <a href="contact.html" class="nav-cta">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section section-cream room-page">
+    <div class="container">
+      <div class="room-top-bar">
+        <a href="index.html" class="btn btn-outline-dark">العودة إلى الرئيسية</a>
+      </div>
+
+      <div class="room-hero">
+        <div class="room-hero-text">
+          <span class="card-tag">الأدب والسرد</span>
+          <h1>غرفة الكاتب</h1>
+          <p>
+            هنا يظهر قلم غازي القصيبي الروائي والمقالي؛ حيث يجمع بين السخرية الذكية، والنقد الاجتماعي، والحوار الفكري الذي يطرح الأسئلة الكبيرة بأسلوب ممتع.
+          </p>
+        </div>
+        <div class="room-photo-card">
+          <img src="writer.jpg" alt="صورة غرفة الكاتب - غازي القصيبي">
+          <p class="img-caption">غرفة الكاتب — الرواية والمقال والسرد الفكري</p>
+        </div>
+      </div>
+
+      <section class="interactive-panel">
+        <h2>محطات ومقتطفات أدبية تفاعلية</h2>
+        <p class="panel-subtitle">اضغط على أي زر لاستعراض جانب من تجربة الكاتب:</p>
+
+        <div class="room-tabs" role="tablist" aria-label="محطات غرفة الكاتب">
+          <button type="button" class="room-tab-btn active" data-target="writer-tab-1">الرواية الساخرة</button>
+          <button type="button" class="room-tab-btn" data-target="writer-tab-2">ذاكرة الجيل</button>
+          <button type="button" class="room-tab-btn" data-target="writer-tab-3">أسلوب المقال</button>
+        </div>
+
+        <div class="room-tab-contents">
+          <div id="writer-tab-1" class="room-tab-panel active">
+            <h3>الرواية الساخرة (مثل العصفورية)</h3>
+            <p>
+              يعتمد الحوار الفكري والرمزية الساخرة لمناقشة تناقضات الواقع، والسلطة، والعقل البشري دون وعظ مباشر أو ثقل أكاديمي.
+            </p>
+          </div>
+
+          <div id="writer-tab-2" class="room-tab-panel">
+            <h3>ذاكرة الجيل (مثل شقة الحرية)</h3>
+            <p>
+              يرصد تحولات الأحلام والطموحات عبر الزمن، مبرزًا كيف تتقاطع السيرة الفردية مع التحولات الفكرية والاجتماعية.
+            </p>
+          </div>
+
+          <div id="writer-tab-3" class="room-tab-panel">
+            <h3>أسلوب المقال</h3>
+            <p>
+              يتميّز برشاقة العبارة، وسرعة النفاذ إلى الفكرة، والقدرة على تبسيط القضايا المعقدة بلمسة إنسانية واضحة.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>مشروع وحدة بالرقمية — «ما وراء الشخصية: غازي القصيبي»</p>
+      <a href="index.html">العودة إلى الرئيسية</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
